@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mel delícias | Confeitaria Artesanal</title>
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <link rel="shortcut icon" href="imagens/favicon.ico">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS customizado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="imagens/logo_menu.png" alt="Logo mel delícias" width="120" title="Clique para ampliar a logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <!-- ACTIVE DA HOME -->
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre Nós</a></li>
+                        <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO DA HOME -->
+    <main>
+
+        <section class="hero-mel">
+            <div class="container text-center">
+                <h1>Bem-vindo à mel delícias</h1>
+                <p class="lead">O seu refúgio urbano para um café da tarde aconchegante e doces feitos com amor.</p>
+                <a href="produtos.html" class="btn btn-primary">Conheça nosso cardápio</a>
+            </div>
+        </section>
+
+        <!-- Carrossel Bootstrap -->
+        <section class="container my-5">
+            <div id="carrosselDestaques" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrosselDestaques" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carrosselDestaques" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carrosselDestaques" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner rounded">
+                    <div class="carousel-item active">
+                        <img src="imagens/bolo_chocolate.jpg" class="d-block w-100" alt="Bolo de chocolate com cobertura cremosa" style="height: 400px; object-fit: cover;">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagens/torta_de_limao.jpg" class="d-block w-100" alt="Torta de limão com merengue" style="height: 400px; object-fit: cover;">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagens/torta_salgada.jpg" class="d-block w-100" alt="Torta fria de frango" style="height: 400px; object-fit: cover;">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselDestaques" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselDestaques" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Destaques (Produtos com Modal) -->
+        <section class="container my-5">
+            <h2 class="text-center mb-4">Nossos Destaques</h2>
+            <div class="row">
+                <!-- Destaque 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="imagens/bolo_de_cenoura.jpg" class="card-img-top" alt="Bolo de cenoura com cobertura de chocolate" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Bolo de Cenoura</h5>
+                            <p class="card-text">Massa macia com cobertura de chocolate, perfeito para acompanhar um café.</p>
+                            <!-- Botão que abre o Modal -->
+                            <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalBolo">
+                                Saiba Mais
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Destaque 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="imagens/torta_salgada.jpg" class="card-img-top" alt="Torta fria de frango" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Torta de Frango</h5>
+                            <p class="card-text">A tradicional torta de frango, com um toque que a deixa irresistível.</p>
+                            <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalTorta">
+                                Saiba Mais
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Destaque 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="imagens/cafe_expresso.jpg" class="card-img-top" alt="Xícara de café expresso" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Café Expresso</h5>
+                            <p class="card-text">Grãos selecionados para a xícara perfeita.</p>
+                            <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalCafe">
+                                Saiba Mais
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Modal Bolo -->
+    <div class="modal fade" id="modalBolo" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Bolo de Cenoura</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Bolo de cenoura fofinho com cobertura de chocolate. O companheiro ideal para o café da tarde.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Torta de Frango -->
+    <div class="modal fade" id="modalTorta" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Torta de Frango</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Fatia de torta fria de frango, ótima para o lanche da tarde. Combina com um suco ou um café.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Café -->
+    <div class="modal fade" id="modalCafe" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Café Expresso</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Trabalhamos com grãos 100% arábica de pequenos produtores. Moagem na hora para garantir o aroma e sabor perfeitos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-light text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1">Feito com amor. Adoçado com carinho.</p>
+            <p class="mb-1">Rua das Abelhas, 123 - Rio de Janeiro, RJ</p>
+            <p class="mb-0">(21) 98765-4321 | contato@meldelicias.com</p>
+            <p class="mt-3 text-muted">&copy; 2026 mel delícias. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JavaScript Bundle com Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
